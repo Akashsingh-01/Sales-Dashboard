@@ -1,0 +1,17 @@
+{
+  "name": "StoryNest Dark Modern",
+  "dataColors": [
+    "#00B3A6",
+    "#7C4DFF",
+    "#FF7A59",
+    "#FFC107",
+    "#4CAF50",
+    "#03A9F4",
+    "#E91E63",
+    "#9C27B0"
+  ],
+  "background": "#0F1724",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#00B3A6",
+  "visualStyles": {}
+}
